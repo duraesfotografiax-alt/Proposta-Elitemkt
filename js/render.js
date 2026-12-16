@@ -33,9 +33,9 @@
   function demosHtml(d) {
     return (window.demosDe ? demosDe(d) : (d.demos || [])).map(function (k) {
       var D = (window.DEMOS || {})[k]; if (!D) return "";
-      return '<section class="sec demo"><div class="wrap"><div class="sec-head"><span class="pill">' + esc(D.titulo) + "</span><p>" + esc(D.sub) + '</p></div><div class="shots">' +
-        D.passos.map(function (p, i) { return '<figure class="shot"><div class="ph"><img src="img/demos/' + esc(k) + "/" + esc(p[0]) + '" alt="' + esc(p[1]) + '" loading="lazy"></div><figcaption><span>' + (i + 1) + "</span><b>" + esc(p[1]) + "</b><p>" + esc(p[2]) + "</p></figcaption></figure>"; }).join("") + "</div>" +
-        (D.app ? '<div class="live"><div class="live-txt"><span class="kicker">Teste você mesmo</span><h3>Mexa no app de verdade</h3><p>Preencha uma inscrição, simule o pagamento e veja o ingresso. É só uma demonstração: nada é enviado nem cobrado.</p><a class="btn gold-bg" href="' + esc(D.app) + '" target="_blank" rel="noopener">Abrir em tela cheia</a></div>' +
+      return '<section class="sec demo"><div class="wrap"><div class="sec-head"><span class="pill">' + esc(D.titulo) + "</span><p>" + esc(D.sub) + '</p></div>' + ((D.passos||[]).length ? '<div class="shots">' : "") +
+        (D.passos||[]).map(function (p, i) { return '<figure class="shot"><div class="ph"><img src="img/demos/' + esc(k) + "/" + esc(p[0]) + '" alt="' + esc(p[1]) + '" loading="lazy"></div><figcaption><span>' + (i + 1) + "</span><b>" + esc(p[1]) + "</b><p>" + esc(p[2]) + "</p></figcaption></figure>"; }).join("") + ((D.passos||[]).length ? "</div>" : "") +
+        (D.app ? '<div class="live"><div class="live-txt"><span class="kicker">Teste você mesmo</span><h3>Mexa no sistema de verdade</h3><p>' + esc(D.live || 'Preencha uma inscrição, simule o pagamento e veja o ingresso. É só uma demonstração: nada é enviado nem cobrado.') + '</p><a class="btn gold-bg" href="' + esc(D.app) + '" target="_blank" rel="noopener">Abrir em tela cheia</a></div>' +
           '<div class="phone"><iframe data-src="' + esc(D.app) + '" title="' + esc(D.nome) + '" loading="lazy"></iframe><button class="phone-go" type="button">Toque para testar</button></div></div>' : "") +
         "</div></section>";
     }).join("");

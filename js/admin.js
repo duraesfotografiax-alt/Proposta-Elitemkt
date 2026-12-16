@@ -119,8 +119,8 @@
   function lerForm() {
     if (document.querySelector("#main [data-demo]")) {
       form.demos = Array.prototype.map.call(document.querySelectorAll("#main [data-demo]:checked"), function (el) { return el.getAttribute("data-demo"); });
-      var cb = document.querySelector('#main [data-demo="barao"]'), nm = (document.querySelector('#main [data-k="cliente"]') || {}).value || form.cliente || "";
-      form.demoOff = !!(cb && !cb.checked && /bar[aã]o/i.test(nm));
+      var nm = (document.querySelector('#main [data-k="cliente"]') || {}).value || form.cliente || "";
+      form.demoOff = Object.keys(window.DEMOS || {}).some(function (k) { var D = DEMOS[k], cb = document.querySelector('#main [data-demo="' + k + '"]'); var rx = D.match || (k === "barao" ? /bar[aã]o/i : null); return !!(rx && rx.test(nm) && cb && !cb.checked); });
     }
     document.querySelectorAll("#main [data-k]").forEach(function (el) {
       var k = el.getAttribute("data-k").split("."), v = el.type === "checkbox" ? el.checked : el.value;
