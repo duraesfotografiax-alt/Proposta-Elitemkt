@@ -59,7 +59,8 @@
       nome: "Sistema completo (restaurante)",
       titulo: "Sistema do seu restaurante",
       subtitulo: "Cardápio online, balcão com balança, caixa, cozinha, garçom e entregas com motoboy: tudo num sistema só, com a sua marca.",
-      nota: "A implantação é paga uma vez e inclui instalação na loja, treinamento da equipe e cadastro do cardápio. A mensalidade cobre hospedagem, banco de dados, modo sem internet, segurança, suporte e atualizações. Serviços de terceiros (WhatsApp 360dialog, mensagens da Meta, emissor de nota, certificado digital e chip 4G reserva) são pagos à parte, com valor de custo, sem margem."
+      nota: "A implantação é paga uma vez e inclui instalação na loja, treinamento da equipe e cadastro do cardápio. A mensalidade cobre hospedagem, banco de dados, modo sem internet, segurança, suporte e atualizações. Serviços de terceiros (WhatsApp 360dialog, mensagens da Meta, emissor de nota, certificado digital e chip 4G reserva) são pagos à parte, com valor de custo, sem margem.",
+      indicacao: { t: "Feito com o que você indicou", p: "Cada item destes planos foi montado a partir do que você nos pediu: motoboy com QR e rota, balança, nota fiscal só quando o cliente pedir, garçom para bebidas, prato do dia trocado por vocês no painel, funcionamento sem internet, impressora com IP fixo e atendente com IA no WhatsApp. Se faltar algo que você indicou, é só falar que a gente inclui." }
     },
     parceria: {
       nome: "App com parceria (catálogo e ofertas)",
@@ -97,9 +98,9 @@
 
   /* SISTEMA COMPLETO DE RESTAURANTE (sugestão; edite à vontade em cada proposta) */
   window.PACOTES_SISTEMA = [
-    { nome: "Sistema", valor: "3.500", sufixo: "implantação", mensal: "600", destaque: false, obs: "Mensalidade de suporte e atualização, 1º mês grátis. Terceiros (Focus NFe, Firebase, domínio, chip 4G): ~R$ 320/mês, à parte e a preço de custo.",
+    { nome: "Sistema", valor: "3.500", sufixo: "implantação", mensal: "600", terceiros: "320", destaque: false, obs: "R$ 600 = suporte e atualização, 1º mês grátis. Terceiros (Focus NFe, Firebase, domínio, chip 4G) pagos à parte, a preço de custo.",
       itens: ["Cardápio online com a sua marca e prato do dia", "Marmitex montada passo a passo", "Balcão com comanda e balança", "App do garçom e cozinha com impressão", "Caixa com abertura, sangria e fechamento", "QR na comanda e rota do motoboy", "Funciona sem internet", "Nota fiscal só quando o cliente pedir"] },
-    { nome: "Sistema + IA", valor: "3.500", sufixo: "implantação", mensal: "600", destaque: true, obs: "Mensalidade de suporte e atualização, 1º mês grátis. Terceiros (inclui WhatsApp e IA): ~R$ 600/mês, à parte e a preço de custo.",
+    { nome: "Sistema + IA", valor: "3.500", sufixo: "implantação", mensal: "600", terceiros: "600", destaque: true, obs: "R$ 600 = suporte e atualização, 1º mês grátis. Terceiros (Focus NFe, WhatsApp, IA, Firebase, domínio, chip 4G) pagos à parte, a preço de custo.",
       itens: ["Tudo do plano Sistema", "Atendente com IA no WhatsApp 24h", "IA tira o pedido e manda para a cozinha", "Responde cardápio, prato do dia e taxa"] },
     { nome: "Marketing", valor: "1.600", sufixo: "por mês", mensal: "", destaque: false, obs: "Opcional, à parte do sistema.",
       itens: ["Redes sociais e tráfego pago", "Filmagem e fotos do restaurante", "Visita toda semana para produzir conteúdo"] }

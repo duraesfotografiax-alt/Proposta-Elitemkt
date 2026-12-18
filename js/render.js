@@ -85,7 +85,8 @@
         }).join("") +
         '<div class="price">' + (val ? '<div class="v"><small>R$</small>' + esc(val) + "</div>" : '<div class="v" style="font-size:1.5rem">Valor sob consulta</div>') +
         (p.sufixo ? '<div class="s">' + esc(p.sufixo) + "</div>" : "") +
-        (p.mensal ? '<div class="mensal">+ R$ ' + esc(p.mensal) + ' <span>por mês</span></div>' : "") + "</div>" +
+        (p.mensal ? '<div class="mensal">+ R$ ' + esc(p.mensal) + ' <span>por mês</span></div>' : "") +
+        (p.terceiros ? '<div class="terc">+ cerca de R$ ' + esc(p.terceiros) + ' <span>por mês em programas de terceiros</span></div>' : "") + "</div>" +
         (p.obs ? '<p class="obs">' + esc(p.obs) + "</p>" : "") +
         '<a class="btn' + (p.destaque ? " gold-bg" : "") + '" href="' + esc(waLink(msg)) + '" target="_blank" rel="noopener">' + (d.tipo === "personalizado" ? "Quero este serviço" : d.tipo === "digital" || d.tipo === "parceria" || d.tipo === "sistema" ? "Quero esta opção" : d.tipo === "renovacao" ? "Quero renovar" : "Quero este plano") + "</a>" +
         "</div></article>";
@@ -150,7 +151,8 @@
       demosHtml(d) + comparativoHtml(K) +
       '<section class="sec starry" id="planos" style="' + fundo + '"><div class="wrap"><div class="sec-head"><span class="pill">' + esc(K.titulo) + "</span><p>" + esc(K.subtitulo) + "</p></div>" +
       '<div class="plans n' + Math.min(Math.max(pks.length, 1), 3) + '">' + pkHtml + "</div>" +
-      (d.nota ? '<p class="pay-note">' + esc(d.nota) + "</p>" : "") + "</div></section>" +
+      (d.nota ? '<p class="pay-note">' + esc(d.nota) + "</p>" : "") +
+      (K.indicacao ? '<div class="indic"><b>' + esc(K.indicacao.t) + "</b><p>" + esc(K.indicacao.p) + "</p></div>" : "") + "</div></section>" +
 
       (clientes ? '<section class="sec"><div class="wrap"><div class="sec-head"><span class="pill">Nossos clientes</span><p>Negócios que já confiam no nosso trabalho.</p></div><div class="clients">' + clientes + "</div></div></section>" : "") +
 
