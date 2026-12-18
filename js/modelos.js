@@ -60,7 +60,7 @@
       titulo: "Sistema do seu restaurante",
       subtitulo: "Cardápio online, balcão com balança, caixa, cozinha, garçom e entregas com motoboy: tudo num sistema só, com a sua marca.",
       nota: "A implantação é paga uma vez e inclui instalação na loja, treinamento da equipe e cadastro do cardápio. A mensalidade cobre hospedagem, banco de dados, modo sem internet, segurança, suporte e atualizações. Serviços de terceiros (WhatsApp 360dialog, mensagens da Meta, emissor de nota, certificado digital e chip 4G reserva) são pagos à parte, com valor de custo, sem margem.",
-      indicacao: { t: "Feito com o que você indicou", p: "Cada item destes planos foi montado a partir do que você nos pediu: motoboy com QR e rota, balança, nota fiscal só quando o cliente pedir, garçom para bebidas, prato do dia trocado por vocês no painel, funcionamento sem internet, impressora com IP fixo e atendente com IA no WhatsApp. Se faltar algo que você indicou, é só falar que a gente inclui." }
+      indicacao: { t: "Indique e ganhe", p: "Para cada cliente que você indicar e que fechar com a gente, você ganha 1 mês grátis de suporte e atualização (R$ 600). Os custos dos programas de terceiros continuam normais." }
     },
     parceria: {
       nome: "App com parceria (catálogo e ofertas)",
