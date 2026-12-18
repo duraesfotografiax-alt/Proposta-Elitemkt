@@ -55,6 +55,12 @@
       subtitulo: "Seu app próprio, com a sua marca, sem pagar porcentagem por inscrição ou venda.",
       nota: "A implantação é paga uma vez. A assinatura cobre hospedagem, banco de dados, segurança, suporte e atualizações, com fidelidade de 12 meses. As taxas do Pix e do cartão são cobradas direto pelo banco em cada pagamento."
     },
+    sistema: {
+      nome: "Sistema completo (restaurante)",
+      titulo: "Sistema do seu restaurante",
+      subtitulo: "Cardápio online, balcão com balança, caixa, cozinha, garçom e entregas com motoboy: tudo num sistema só, com a sua marca.",
+      nota: "A implantação é paga uma vez e inclui instalação na loja, treinamento da equipe e cadastro do cardápio. A mensalidade cobre hospedagem, banco de dados, modo sem internet, segurança, suporte e atualizações. Serviços de terceiros (WhatsApp 360dialog, mensagens da Meta, emissor de nota, certificado digital e chip 4G reserva) são pagos à parte, com valor de custo, sem margem."
+    },
     parceria: {
       nome: "App com parceria (catálogo e ofertas)",
       titulo: "Planos do aplicativo",
@@ -87,6 +93,19 @@
       itens: ["# Tudo do Essencial, mais", "A Elite atualiza as ofertas toda semana (até 20 produtos)", "Fotos dos produtos novos feitas por nós", "Oferta do app igual à do jornal de ofertas e dos anúncios", "Atualização como responsabilidade da Elite, escrita no contrato"] },
     { nome: "Completo", foto: "img/demos/barao/plano-3.jpg", valor: "1.750", sufixo: "implantação", mensal: "249,90", destaque: false, obs: "Pode entrar depois, quando a loja quiser.",
       itens: ["# Tudo do Parceria, mais", "Painel com login para a loja", "Pausar itens esgotados na hora", "Taxa de entrega por bairro e retirada", "Painel de pedidos em tempo real", "Controle de estoque e caixa"] }
+  ];
+
+  /* SISTEMA COMPLETO DE RESTAURANTE (sugestão; edite à vontade em cada proposta) */
+  window.PACOTES_SISTEMA = [
+    { nome: "Sistema do restaurante", valor: "4.900", sufixo: "implantação", mensal: "449", destaque: false, obs: "",
+      itens: ["# Cardápio e pedidos", "Cardápio online animado com a sua marca", "Monte sua marmitex passo a passo", "Prato do dia trocado pelo painel", "Cliente acompanha o pedido em tempo real",
+              "# Loja", "Balcão com comanda e balança (lê o peso sozinho)", "App do garçom para bebidas", "Cozinha com impressão automática da comanda", "Caixa com abertura, sangria e fechamento", "4 computadores com PIN por pessoa",
+              "# Entregas", "QR na comanda: motoboy escaneia e sai", "Rota com várias paradas no Google Maps", "Repasse de cada motoboy no fechamento",
+              "# Segurança", "Funciona sem internet e sincroniza quando volta", "Impressora com IP fixo configurada"] },
+    { nome: "Sistema + atendente IA no WhatsApp", valor: "6.400", sufixo: "implantação", mensal: "649", destaque: true, obs: "Custos do WhatsApp (360dialog e mensagens da Meta) pagos à parte, a preço de custo.",
+      itens: ["# Tudo do Sistema do restaurante, mais", "Atendente com IA no WhatsApp 24h", "IA tira o pedido e manda direto para a cozinha", "Responde cardápio, prato do dia, horário e taxa", "Passa para um atendente quando precisar"] },
+    { nome: "Nota fiscal (NFC-e e NF-e)", valor: "600", sufixo: "implantação", mensal: "99", destaque: false, obs: "Adicional a qualquer plano. Emissor (Focus NFe) e certificado digital pagos à parte.",
+      itens: ["# O que está incluso", "Nota só quando o cliente pedir, direto no caixa", "Envio automático dos XML para o contador", "Contingência quando a internet cai", "Configuração com o seu contador"] }
   ];
 
   /* APP POR ASSINATURA (ex.: inscrições de igreja, retiros e eventos). Edite à vontade em cada proposta. */
