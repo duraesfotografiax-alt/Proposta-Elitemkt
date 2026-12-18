@@ -97,13 +97,15 @@
 
   /* SISTEMA COMPLETO DE RESTAURANTE (sugestão; edite à vontade em cada proposta) */
   window.PACOTES_SISTEMA = [
-    { nome: "Sistema do restaurante", valor: "4.900", sufixo: "implantação", mensal: "449", destaque: false, obs: "",
+    { nome: "Sistema do restaurante", valor: "3.500", sufixo: "implantação", mensal: "600", destaque: false, obs: "Mensalidade = suporte e atualização, com o 1º mês grátis. Programas de terceiros (Focus NFe, Firebase, domínio, chip 4G etc.): cerca de R$ 320/mês, pagos à parte a preço de custo.",
       itens: ["# Cardápio e pedidos", "Cardápio online animado com a sua marca", "Monte sua marmitex passo a passo", "Prato do dia trocado pelo painel", "Cliente acompanha o pedido em tempo real",
               "# Loja", "Balcão com comanda e balança (lê o peso sozinho)", "App do garçom para bebidas", "Cozinha com impressão automática da comanda", "Caixa com abertura, sangria e fechamento", "4 computadores com PIN por pessoa",
               "# Entregas", "QR na comanda: motoboy escaneia e sai", "Rota com várias paradas no Google Maps", "Repasse de cada motoboy no fechamento",
               "# Segurança", "Funciona sem internet e sincroniza quando volta", "Impressora com IP fixo configurada"] },
-    { nome: "Sistema + atendente IA no WhatsApp", valor: "6.400", sufixo: "implantação", mensal: "649", destaque: true, obs: "Custos do WhatsApp (360dialog e mensagens da Meta) pagos à parte, a preço de custo.",
+    { nome: "Sistema + atendente IA no WhatsApp", valor: "3.500", sufixo: "implantação", mensal: "600", destaque: true, obs: "Mensalidade = suporte e atualização, com o 1º mês grátis. Programas de terceiros, incluindo WhatsApp (360dialog e mensagens da Meta) e IA: cerca de R$ 600/mês, pagos à parte a preço de custo.",
       itens: ["# Tudo do Sistema do restaurante, mais", "Atendente com IA no WhatsApp 24h", "IA tira o pedido e manda direto para a cozinha", "Responde cardápio, prato do dia, horário e taxa", "Passa para um atendente quando precisar"] },
+    { nome: "Marketing mensal", valor: "1.600", sufixo: "por mês", mensal: "", destaque: false, obs: "Opcional, contratado à parte do sistema. Visita semanal para produzir conteúdo.",
+      itens: ["# O que está incluso", "Gestão de redes sociais", "Tráfego pago (anúncios)", "Filmagem e fotos do restaurante", "Visita toda semana para produzir conteúdo"] },
     { nome: "Nota fiscal (NFC-e e NF-e)", valor: "600", sufixo: "implantação", mensal: "99", destaque: false, obs: "Adicional a qualquer plano. Emissor (Focus NFe) e certificado digital pagos à parte.",
       itens: ["# O que está incluso", "Nota só quando o cliente pedir, direto no caixa", "Envio automático dos XML para o contador", "Contingência quando a internet cai", "Configuração com o seu contador"] }
   ];
