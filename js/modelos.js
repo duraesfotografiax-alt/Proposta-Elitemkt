@@ -60,6 +60,7 @@
       titulo: "Sistema do seu restaurante",
       subtitulo: "Cardápio online, balcão com balança, caixa, cozinha, garçom e entregas com motoboy: tudo num sistema só, com a sua marca.",
       nota: "A implantação é paga uma vez e inclui instalação na loja, treinamento da equipe e cadastro do cardápio. A mensalidade cobre hospedagem, banco de dados, modo sem internet, segurança, suporte e atualizações. Serviços de terceiros (WhatsApp 360dialog, mensagens da Meta, emissor de nota, certificado digital e chip 4G reserva) são pagos à parte, com valor de custo, sem margem.",
+      terceirosBand: { t: "Programas de terceiros: R$ 320/mês sem IA · R$ 600/mês com IA", p: "Valor de custo, pago à parte da mensalidade de R$ 600 (suporte e atualização). Inclui nota fiscal (Focus), servidor, domínio e chip 4G; com IA entram também WhatsApp e a inteligência artificial." },
       indicacao: { t: "Indique e ganhe", p: "Para cada cliente que você indicar e que fechar com a gente, você ganha 1 mês grátis de suporte e atualização (R$ 600). Os custos dos programas de terceiros continuam normais." }
     },
     parceria: {
